@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EchoSense AI - Smart Voice Studio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🎙️ EchoSense AI</h1>
+        <p>Real-Time Intelligent Voice, Sound and Image Detection</p>
+    </header>
+
+    <main class="container">
+
+        <!-- Voice Recording -->
+        <section class="card recording-card">
+            <h2>Voice Recording</h2>
+
+            <div class="mic-icon">🎤</div>
+
+            <p id="recordingStatus">Ready to record</p>
+
+            <div class="buttons">
+                <button id="startBtn">▶ Start Recording</button>
+                <button id="stopBtn" disabled>■ Stop Recording</button>
+            </div>
+
+            <div class="waveform">
+                <div></div><div></div><div></div>
+                <div></div><div></div><div></div>
+                <div></div><div></div><div></div>
+                <div></div><div></div><div></div>
+            </div>
+        </section>
+
+        <!-- Live Speech Recognition -->
+        <section class="card">
+            <h2>Live Speech Recognition</h2>
+            <p id="transcript">
+                Your spoken words will appear here...
+            </p>
+        </section>
+
+        <!-- AI Topic Detection -->
+        <section class="card">
+            <h2>AI Topic Detection</h2>
+
+            <div class="topic-box">
+                <span>Detected Topic:</span>
+                <h3 id="detectedTopic">Waiting for speech...</h3>
+            </div>
+        </section>
+
+        <!-- Live Image Detection -->
+        <section class="card image-card">
+            <h2>Live Image Detection</h2>
+
+            <div class="image-box">
+                <img id="detectedImage"
+                     src=""
+                     alt="Detected topic image"
+                     hidden>
+
+                <p id="imageStatus">
+                    Waiting for speech...
+                </p>
+            </div>
+        </section>
+
+        <!-- Background Sound Effects -->
+        <section class="card">
+            <h2>Background Sound Effects</h2>
+
+            <div class="sound-box">
+                <span>🔊</span>
+
+                <div>
+                    <h3 id="soundName">No sound playing</h3>
+                    <p id="soundStatus">
+                        Waiting for topic detection
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Audio Controls -->
+        <section class="card controls">
+            <h2>Audio Controls</h2>
+
+            <label for="voiceVolume">Voice Volume</label>
+            <input type="range" id="voiceVolume"
+                   min="0" max="100" value="100">
+
+            <label for="backgroundVolume">
+                Background Sound Volume
+            </label>
+
+            <input type="range" id="backgroundVolume"
+                   min="0" max="100" value="25">
+
+            <label class="mute-label">
+                <input type="checkbox" id="muteSound">
+                Mute Background Sound
+            </label>
+        </section>
+
+        <!-- Recording Playback -->
+        <section class="card">
+            <h2>Recording Playback</h2>
+
+            <audio id="playback" controls></audio>
+
+            <button id="downloadBtn" disabled>
+                Download Recording
+            </button>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>EchoSense AI | Intelligent Audio and Image Experience</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

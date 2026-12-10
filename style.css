@@ -1,0 +1,214 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #101827;
+    color: white;
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 30px 15px;
+    background: #17243a;
+}
+
+header h1 {
+    color: #38bdf8;
+    margin-bottom: 10px;
+    font-size: 32px;
+}
+
+header p {
+    color: #cbd5e1;
+}
+
+/* Main dashboard */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+/* Cards */
+.card {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #334155;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.card h2 {
+    font-size: 19px;
+    color: #38bdf8;
+    margin-bottom: 20px;
+}
+
+/* Recording section */
+.recording-card {
+    text-align: center;
+}
+
+.mic-icon {
+    font-size: 55px;
+    margin: 20px;
+}
+
+#recordingStatus {
+    color: #94a3b8;
+    margin-bottom: 20px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* Buttons */
+button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 8px;
+    background: #0284c7;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+button:hover:not(:disabled) {
+    background: #0369a1;
+    transform: translateY(-2px);
+}
+
+button:disabled {
+    background: #475569;
+    cursor: not-allowed;
+}
+
+/* Waveform decoration */
+.waveform {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    height: 45px;
+    margin-top: 20px;
+}
+
+.waveform div {
+    width: 5px;
+    height: 12px;
+    border-radius: 5px;
+    background: #38bdf8;
+}
+
+/* Transcript */
+#transcript {
+    color: #cbd5e1;
+    line-height: 1.7;
+    min-height: 50px;
+}
+
+/* Topic detection */
+.topic-box,
+.sound-box {
+    background: #26364d;
+    padding: 18px;
+    border-radius: 10px;
+}
+
+.topic-box span,
+.sound-box p {
+    color: #94a3b8;
+}
+
+.topic-box h3,
+.sound-box h3 {
+    margin-top: 10px;
+}
+
+/* Image display */
+.image-box {
+    background: #26364d;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    min-height: 180px;
+}
+
+.image-box img {
+    width: 100%;
+    max-height: 230px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+
+#imageStatus {
+    color: #cbd5e1;
+    padding: 10px;
+}
+
+/* Sound display */
+.sound-box {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.sound-box span {
+    font-size: 35px;
+}
+
+/* Audio controls */
+.controls label {
+    display: block;
+    margin: 15px 0 8px;
+}
+
+input[type="range"] {
+    width: 100%;
+    accent-color: #38bdf8;
+}
+
+.mute-label {
+    display: flex !important;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Playback */
+audio {
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #94a3b8;
+}
+
+/* Mobile screen */
+@media (max-width: 500px) {
+    .container {
+        width: 94%;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+}
